@@ -1,5 +1,5 @@
 
-# Instalação
+## Instalação
 
 Pytuguês se baseia e é implementado em Python 3. Antes da instalação completa do
 Pytuguês, é necessário instalar antes algumas bibliotecas adicionais
@@ -86,7 +86,9 @@ isto não funcione (especialmente nas versões mais novas do Windows), procure
 o executável do tugalinhas na pasta ``c:\Python34\Scripts\`` ou execute o
 comando ``python -m pytuga`` do terminal.
 
-# Configurando Ambiente de Desenvolvimento
+------------
+
+## Configurando Ambiente de Desenvolvimento
 
 Para contribuir deve-se usar git clone e fork nos projetos transpyler, qturtle e pytuga no link 
 oficial do repositório https://github.com/Transpyler:
