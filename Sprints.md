@@ -25,13 +25,13 @@ As datas das sprints serão definidas respeitando o calendário acadêmico e as 
 |-| Apurar funcionamento do PrettyCall | Rafael & Geison |
 
 
-| | PYTUGA | Issue | Responsável |
+| PYTUGA | Issue | Responsável |
 |------|--------|--------|
 |-| Implementar função ajuda, tutorial e licença | Júlio |
 |-| Consertar documentação/Funcionamento do tutorial | Rudmar & Júlio |
 
 ## Sprint 2
 
-| | QTURTLE | Issue | Responsável |
+| QTURTLE | Issue | Responsável |
 |------|--------|--------|
 |-| Aumentar cobertura de testes | Equipe |
