@@ -35,8 +35,6 @@ Issues entregues:
 
 * #7 Carregar documentação do Sphinx na tela de ajuda da interface gráfica
 
-* #8 Permitir mudança do avatar
-
 ## Novas issues
 
 
