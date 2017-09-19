@@ -10,7 +10,7 @@ As datas das sprints serão definidas respeitando o calendário acadêmico e as 
 
 ## Sprint 1
 
-| | QTURTLE | Issue | Responsável |
+| QTURTLE | Issue | Responsável |
 |-|------|--------|--------|
 |-|-| Criar Integração Contínua | Ulysses |
 |-|-| Criar Testes de Integração | Hugo & Ulysses |
