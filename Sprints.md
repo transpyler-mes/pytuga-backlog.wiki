@@ -11,27 +11,27 @@ As datas das sprints serão definidas respeitando o calendário acadêmico e as 
 ## Sprint 1
 
 | QTURTLE | Issue | Responsável |
-|-|------|--------|--------|
-|-|-| Criar Integração Contínua | Ulysses |
-|-|-| Criar Testes de Integração | Hugo & Ulysses |
-|-|-| Animação do turtle | Rafael |
-|-|-| Suporte para desenhos de textos | Phelipe & Cecília |
-|-|-| Suporte para imprimir carimbos | Phelipe |
-|-|-| Documentação Sphinx na interface da aplicação | Rudmar |
-|-|-| Permitir mudança de Avatar | Geison |
+|------|--------|--------|
+|-| Criar Integração Contínua | Ulysses |
+|-| Criar Testes de Integração | Hugo & Ulysses |
+|-| Animação do turtle | Rafael |
+|-| Suporte para desenhos de textos | Phelipe & Cecília |
+|-| Suporte para imprimir carimbos | Phelipe |
+|-| Documentação Sphinx na interface da aplicação | Rudmar |
+|-| Permitir mudança de Avatar | Geison |
 
-| | TRANSPYLER | Issue | Responsável |
-|-|------|--------|--------|
-|-|-| Apurar funcionamento do PrettyCall | Rafael & Geison |
+| TRANSPYLER | Issue | Responsável |
+|------|--------|--------|
+|-| Apurar funcionamento do PrettyCall | Rafael & Geison |
 
 
 | | PYTUGA | Issue | Responsável |
-|-|------|--------|--------|
-|-|-| Implementar função ajuda, tutorial e licença | Júlio |
-|-|-| Consertar documentação/Funcionamento do tutorial | Rudmar & Júlio |
+|------|--------|--------|
+|-| Implementar função ajuda, tutorial e licença | Júlio |
+|-| Consertar documentação/Funcionamento do tutorial | Rudmar & Júlio |
 
 ## Sprint 2
 
 | | QTURTLE | Issue | Responsável |
-|-|------|--------|--------|
-|-|-| Aumentar cobertura de testes | Equipe |
+|------|--------|--------|
+|-| Aumentar cobertura de testes | Equipe |
