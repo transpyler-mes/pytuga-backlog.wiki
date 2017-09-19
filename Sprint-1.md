@@ -29,13 +29,7 @@
 
 ![quadro_sprint1](https://user-images.githubusercontent.com/15203823/30607441-696fdd5e-9d4b-11e7-82e5-0d185e4db83e.jpg)
 
-## Resultados Sprint 1
-
-Issues entregues: 
-
-* #7 Carregar documentação do Sphinx na tela de ajuda da interface gráfica
-
-## Novas issues
+## Resultados e Novas issues
 
 
 | TESTES | Issue | Responsável | Status |
@@ -46,4 +40,5 @@ Issues entregues:
 
 | DOCUMENTAÇÃO | Issue | Responsável | Status |
 |------|--------|--------|--------|
+|#7| Carregar documentação do Sphinx na tela de ajuda da interface gráfica | Rudmar | Entregue |
 |#23| Atualizar documentação da instalação | Phelipe | Entregue |
