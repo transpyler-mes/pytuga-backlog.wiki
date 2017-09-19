@@ -1,5 +1,9 @@
 # Pytuguês
-<p align="justify">O pytugues é um projeto criado pelo Prof.Fábio Macedo Mendes, com o propósito de facilitar o aprendizado da linguagem python através de um sistema interativo e com comandos na lingua portuguesa.
+<p align="justify">O Pytuguês é um projeto criado pelo Prof.Fábio Macedo Mendes, com o propósito de facilitar o aprendizado da linguagem python através de um sistema interativo e com comandos na lingua portuguesa.</p>
+
+## Manual de Instalação
+
+<p align="justify">O manual de instalação do Pytuguês pode ser acessado através <a href="https://github.com/transpyler-mes/pytuga-backlog/wiki/Manual-de-Instala%C3%A7%C3%A3o">deste link</a>.</p>
 
 ## Tecnologias Utilizadas
 <p align="justify">Lista de tecnologias utilizadas por este projeto em sua manutenção.
