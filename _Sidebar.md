@@ -7,3 +7,6 @@
 * [Sprints](https://github.com/transpyler-mes/pytuga-backlog/wiki/Sprints)
 
  >* [Sprint 1](https://github.com/transpyler-mes/pytuga-backlog/wiki/Sprint-1)
+
+ >* [Sprint 2](https://github.com/transpyler-mes/pytuga-backlog/wiki/Sprint-2)
+
