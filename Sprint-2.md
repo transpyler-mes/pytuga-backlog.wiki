@@ -16,7 +16,7 @@
 | QTURTLE | Issue | Responsável | Status |
 |------|--------|--------|--------|
 |#26| Refatorar qtconsole | Ulysses | Entregue |
-|#5| Suporte para carimbos (Imprimir figuras) | Phelipe |  |
+|#5| Suporte para carimbos (Imprimir figuras) | Phelipe | Não entregue |
 |#7| Carregar documentação do Sphinx na tela de ajuda da interface gráfica | Rudmar | Não entregue |
 |#15| Implementar função ajuda, tutorial e licença | Júlio | Não entregue |
 |#17| Corrigir funcionamento do método limpar() | Cecilia | Não entregue |
