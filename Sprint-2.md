@@ -21,3 +21,6 @@
 |#15| Implementar função ajuda, tutorial e licença | Júlio | Não entregue |
 |#17| Corrigir funcionamento do método limpar() | Cecilia | Não entregue |
 
+| REFATORAÇÃO | Responsável | Status |
+|------|--------|--------|--------|
+|Refatorando os métodos que representam a tradução do namespace | - | Entregue |
