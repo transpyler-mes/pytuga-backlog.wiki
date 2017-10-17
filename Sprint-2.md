@@ -6,7 +6,7 @@
 |------|--------|--------|
 |-| Aumentar cobertura de testes | Equipe |
 
-## Resultados e Novas issues
+## Novas issues
 
 | TESTES | Issue | Responsável | Status |
 |------|--------|--------|--------|
