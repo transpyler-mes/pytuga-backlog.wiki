@@ -7,6 +7,8 @@
 | Issue | Descrição | Responsável | Status |
 |------|--------|--------|--------|
 |#30| Aumentar para 85% a cobertura de testes (Pytuga) | Geison | Entregue |
+|#29| Aumentar para 75% a cobertura de testes (Qturtle) | Rafael | Não entregue |
+
 
 * ### <b>Refatoração</b>
 
