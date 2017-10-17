@@ -1,4 +1,4 @@
-# Planejamento Sprint 1
+# Planejamento e Resultados Sprint 1
 
 ## Issues
 
@@ -29,7 +29,7 @@
 
 ![quadro_sprint1](https://user-images.githubusercontent.com/15203823/30607441-696fdd5e-9d4b-11e7-82e5-0d185e4db83e.jpg)
 
-## Resultados e Novas issues
+## Novas issues
 
 
 | TESTES | Issue | Responsável | Status |
