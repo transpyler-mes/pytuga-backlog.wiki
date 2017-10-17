@@ -1,4 +1,4 @@
-# Planejamento Sprint 2
+# Planejamento e Resultados Sprint 2
 
 ## Issues
 
