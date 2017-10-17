@@ -5,7 +5,7 @@
 * ### <b>Testes</b>
 
 | Issue | Descrição | Responsáveis | Status |
-|------|--------|--------|--------|
+|:------:|:--------:|:--------:|:--------:|
 |#29| Aumentar para 75% a cobertura de testes (Qturtle) | Rafael | Não entregue |
 |#30| Aumentar para 85% a cobertura de testes (Pytuga) | Geison | Entregue |
 
@@ -30,11 +30,11 @@
 
 | Issue | Descrição | Responsáveis | Status |
 |----|---|----|----|
-| #6 | Persistir as configurações da interface gráfica | Ulysses | |
+| #6 | Persistir as configurações da interface gráfica | Ulysses | Entregue |
 
 * ### <b>Pytuga</b>
 
 | Issue | Descrição | Responsáveis | Status |
 |----|---|----|----|
-| #37 | Atualizar manual de instalação do ambiente pytuga | Cecilia | |
+| #37 | Atualizar manual de instalação do ambiente pytuga | Cecilia | Entregue |
 
