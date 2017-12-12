@@ -24,7 +24,7 @@
 | Nome | Responsáveis | Status |
 |------|--------|--------|
 | Análise estática de código | Rudmar e Phelipe | Entregue |
-| Refatoração dos testes da [Issue #36](https://github.com/transpyler-mes/pytuga-backlog/issues/36) | Rafael e Geison |  |
+| Refatoração dos testes da [Issue #36](https://github.com/transpyler-mes/pytuga-backlog/issues/36) | Rafael e Geison | Entregue |
 
 * ### <b>Qturtle</b>
 
